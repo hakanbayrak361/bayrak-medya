@@ -1,6 +1,6 @@
 # Arşiv kataloğu
 
-Bayrak Arşiv klasöründen seçilip küçültülmüş (en uzun kenar 1600px) fotoğraflar. Kullanıcı arşivdeki tüm fotoğrafların paylaşılabileceğini söyledi. Son kullanılanlar: 2026-11 gönderileri.
+Bayrak Arşiv klasöründen seçilip küçültülmüş (en uzun kenar 1600px) fotoğraflar. Kullanıcı arşivdeki tüm fotoğrafların paylaşılabileceğini söyledi. Son kullanılanlar: 2026-11 ve 2026-12 gönderileri. Not: Taif hiçbir gönderide geçmez (kullanıcı talimatı).
 
 ## belgeler/
 | dosya | içerik |
@@ -35,7 +35,7 @@ Bayrak Arşiv klasöründen seçilip küçültülmüş (en uzun kenar 1600px) fo
 | grup_14.jpg | yatay | Kâbe önünde grup, gündüz (2026-11-25 kullanıldı) |
 | grup_15.jpg | yatay | Mescid-i Nebevi önünde grup, akşam ışıkları (2026-11-25 kullanıldı) |
 | grup_16.jpg | yatay | bahçede BAYRAK pankartıyla grup |
-| grup_17.jpg | yatay | BAYRAK etiketli otobüs önünde yolcular |
+| grup_17.jpg | yatay | BAYRAK etiketli otobüs önünde yolcular (2026-12-05 kullanıldı) |
 | grup_18.jpg | yatay | havalimanı terminalinde büyük grup |
 | grup_19.jpg | dikey | Mescid-i Nebevi içinde oturan yaşlı yolcu |
 | grup_20.jpg | dikey | otel girişinde ihramlı erkekler (2026-11-25 kullanıldı) |
@@ -54,14 +54,14 @@ Tur sayfası: https://bayrakturizm.com.tr/turlar/servisli-umre (14-28 Aralık 20
 ## video/ (15 sn, 1080x1920 dikey, orijinal sesli Reels klipleri; geçmiş gruplardan, tarih belirtilmemiş: "gruplarımızdan" diye sun, "şu an" deme)
 | dosya | içerik |
 |---|---|
-| kabe_tavaf.mp4 | Gece Kâbe'de ihramlı grup tavafta, Kâbe kadrajda (en güçlü klip) |
-| harem_ihram_yuruyus.mp4 | Mescid-i Haram'da ihramlı yolcular yürüyor, gece |
+| kabe_tavaf.mp4 | Gece Kâbe'de ihramlı grup tavafta, Kâbe kadrajda (en güçlü klip) (2026-12-03 Reels) |
+| harem_ihram_yuruyus.mp4 | Mescid-i Haram'da ihramlı yolcular yürüyor, gece (2026-12-03 Reels) |
 | mescit_ici_dua.mp4 | İhramlı erkek yolcular mescitte oturmuş dua ediyor |
-| medine_aksam.mp4 | Medine'de akşam, kadın yolcular Mescid-i Nebevi civarında yürüyor |
+| medine_aksam.mp4 | Medine'de akşam, kadın yolcular Mescid-i Nebevi civarında yürüyor (2026-12-03 Reels) |
 | uhud_pankart.mp4 | Uhud'da BAYRAK pankartıyla geniş grup (yatay kaynak, bulanık kenarlı) |
 | otobus_hoca_anlatim.mp4 | Otobüste ihramlı hoca mikrofonla anlatım/telbiye yapıyor (ses önemli) |
 | otobus_rehber_anlatim.mp4 | Otobüste rehber mikrofonla kameraya konuşuyor, arkada yolcular (ses önemli) |
-| otobus_hareket.mp4 | Otobüs önünde yolcular, yola çıkış |
+| otobus_hareket.mp4 | Otobüs önünde yolcular, yola çıkış (2026-12-03 Reels) |
 
 Bilgisayardaki arşivde kalan: Videolar/ altında kullanılmamış diğer ham videolar.
 
@@ -71,18 +71,18 @@ Bilgisayardaki arşivde kalan: Videolar/ altında kullanılmamış diğer ham vi
 |---|---|---|
 | img_7488.jpg | yatay | İzmit ofis binası, cadde görünümü, uzak çekim |
 | img_7489.jpg | yatay | Bina cephesi, BAYRAK Hac-Umre tabelası görünüyor |
-| img_7490.jpg | dikey | Bina girişi, BAYRAK TURİZM ve büyük BAYRAK Hac-Umre tabelası yakın (en iyi cephe karesi) |
+| img_7490.jpg | dikey | Bina girişi, BAYRAK TURİZM ve büyük BAYRAK Hac-Umre tabelası yakın (en iyi cephe karesi) (2026-12-01 kullanıldı) |
 | img_7491.jpg | dikey | Cephe, HAC-UMRE dikey tabela ve BAYRAK tabelası, cadde ile |
 | img_7492.jpg | dikey | Cephe, umre turları afişli tabela |
-| img_7493.jpg | dikey | Kavala İşhanı No:37 kat listesi, Kat 1 BAYRAK Turizm |
+| img_7493.jpg | dikey | Kavala İşhanı No:37 kat listesi, Kat 1 BAYRAK Turizm (2026-12-01 kullanıldı) |
 | img_7494.jpg | dikey | Kat listesi yakın, BAYRAK tabelası |
 | img_7495.jpg | dikey | Kavala İş Hanı No:37 kat listesi, duvarda |
 | img_7496.jpg | dikey | Ofis koridoru, Mescid-i Nebevi ve Kâbe ışıklı panosu, ofis kapısı |
-| img_7497.jpg | dikey | Koridor, Kâbe ışıklı panosu ve BAYRAK logosu, ofis kapısı (güçlü kare) |
+| img_7497.jpg | dikey | Koridor, Kâbe ışıklı panosu ve BAYRAK logosu, ofis kapısı (güçlü kare) (2026-12-01 kullanıldı) |
 | img_7498.jpg | yatay | Koridor yatay, ışıklı Kâbe/Medine panosu |
 | img_7499.jpg | yatay | Koridor yatay, ışıklı pano, kapı |
 | img_7500.jpg | dikey | Kapı yanındaki Bayrak Kılavuz Turizm plaketi |
 | img_7501.jpg | yatay | Ofis girişi, BAYRAK Hac-Umre tabelası ve plaket |
-| img_7502.jpg | yatay | Resepsiyon, duvarda büyük BAYRAK Turizm Seyahat Acentası Hac-Umre logosu (en iyi iç mekân karesi) |
+| img_7502.jpg | yatay | Resepsiyon, duvarda büyük BAYRAK Turizm Seyahat Acentası Hac-Umre logosu (en iyi iç mekân karesi) (2026-12-01 kullanıldı) |
 | img_7503.jpg | yatay | Yönetici odası, masa, Mekke haritası, belgeler duvarda |
 | img_7504.jpg | yatay | Çalışma odası, masa, koltuk, Mekke haritası |
