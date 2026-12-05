@@ -86,3 +86,9 @@ Bilgisayardaki arşivde kalan: Videolar/ altında kullanılmamış diğer ham vi
 | img_7502.jpg | yatay | Resepsiyon, duvarda büyük BAYRAK Turizm Seyahat Acentası Hac-Umre logosu (en iyi iç mekân karesi) (2026-12-01 kullanıldı) |
 | img_7503.jpg | yatay | Yönetici odası, masa, Mekke haritası, belgeler duvarda |
 | img_7504.jpg | yatay | Çalışma odası, masa, koltuk, Mekke haritası |
+
+
+## Kullanıcının gönderdiği tekil fotoğraflar
+| dosya | içerik |
+|---|---|
+| (depoda yalnız tasarım: 2026-12/11-sevval-cuma/sv1.png) | Ofiste Şevval umresi pasaport teslimi, Erdoğan Yavuz (adı "Bey"siz yazılır), 11 Aralık 2026 Cuma gönderisinde kullanıldı |
