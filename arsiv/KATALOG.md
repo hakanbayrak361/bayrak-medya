@@ -23,7 +23,7 @@ Bayrak Arşiv klasöründen seçilip küçültülmüş (en uzun kenar 1600px) fo
 | grup_02.jpg | yatay | Mescid-i Nebevi şemsiyeleri altında grup |
 | grup_03.jpg | yatay | Medine'de ziyaret noktasında grup, Bayrak bayrağı |
 | grup_04.jpg | yatay | mescit içinde oturan grup |
-| grup_05.jpg | yatay | Mescid-i Nebevi ve yeşil kubbe önünde grup (sabah) |
+| grup_05.jpg | yatay | Mescid-i Nebevi ve yeşil kubbe önünde grup (sabah) (2026-12-09 Reels) |
 | grup_06.jpg | yatay | kum tepesi önünde grup |
 | grup_07.jpg | yatay | kafes/parmaklık önünde grup |
 | grup_08.jpg | yatay | avizeli mescit içinde erkek grubu |
@@ -49,18 +49,20 @@ Bilgisayardaki arşivde ayrıca var (henüz buraya alınmadı): Ofis/ 17 HEIC fo
 | rehber_afis_hoca.jpg | 14-28 Aralık 2026 14 günlük servisli umre afişi, Mehmet Yıldırım Hoca rehberliğinde, hoca tel 0532 697 15 43 (2026-11-22 Reels olarak kullanıldı) |
 | rehber_afis.jpg | Aynı afişin hocasız sürümü (2026-11-29 kullanıldı) |
 
-Tur sayfası: https://bayrakturizm.com.tr/turlar/servisli-umre (14-28 Aralık 2026, THY, Mekke Arak Ajyad Hotel, Medine Merkeziye, 4/3/2 kişilik 1.400/1.450/1.500 $, ön kayıt ücretsiz)
+Not (kullanıcı, 7 Aralık 2026): Aralık servisli umre kalkışı 23 Aralık'a alındı, gönderilerde "23 Aralık - 5 Ocak" yazılır (fiyatlar aynı). 9 Aralık Reels'i bu tarihle hazırlandı.
+
+Tur sayfası: https://bayrakturizm.com.tr/turlar/servisli-umre (eski bilgi: 14-28 Aralık 2026, THY, Mekke Arak Ajyad Hotel, Medine Merkeziye, 4/3/2 kişilik 1.400/1.450/1.500 $, ön kayıt ücretsiz)
 
 ## video/ (15 sn, 1080x1920 dikey, orijinal sesli Reels klipleri; geçmiş gruplardan, tarih belirtilmemiş: "gruplarımızdan" diye sun, "şu an" deme)
 | dosya | içerik |
 |---|---|
 | kabe_tavaf.mp4 | Gece Kâbe'de ihramlı grup tavafta, Kâbe kadrajda (en güçlü klip) (2026-12-03 Reels) |
 | harem_ihram_yuruyus.mp4 | Mescid-i Haram'da ihramlı yolcular yürüyor, gece (2026-12-03 Reels) |
-| mescit_ici_dua.mp4 | İhramlı erkek yolcular mescitte oturmuş dua ediyor |
+| mescit_ici_dua.mp4 | İhramlı erkek yolcular mescitte oturmuş dua ediyor (2026-12-09 Reels) |
 | medine_aksam.mp4 | Medine'de akşam, kadın yolcular Mescid-i Nebevi civarında yürüyor (2026-12-03 Reels) |
-| uhud_pankart.mp4 | Uhud'da BAYRAK pankartıyla geniş grup (yatay kaynak, bulanık kenarlı) |
-| otobus_hoca_anlatim.mp4 | Otobüste ihramlı hoca mikrofonla anlatım/telbiye yapıyor (ses önemli) |
-| otobus_rehber_anlatim.mp4 | Otobüste rehber mikrofonla kameraya konuşuyor, arkada yolcular (ses önemli) |
+| uhud_pankart.mp4 | Uhud'da BAYRAK pankartıyla geniş grup (yatay kaynak, bulanık kenarlı) (2026-12-09 Reels) |
+| otobus_hoca_anlatim.mp4 | Otobüste ihramlı hoca mikrofonla anlatım/telbiye yapıyor (ses önemli) (2026-12-09 Reels) |
+| otobus_rehber_anlatim.mp4 | Otobüste rehber mikrofonla kameraya konuşuyor, arkada yolcular (ses önemli) (2026-12-09 Reels) |
 | otobus_hareket.mp4 | Otobüs önünde yolcular, yola çıkış (2026-12-03 Reels) |
 
 Bilgisayardaki arşivde kalan: Videolar/ altında kullanılmamış diğer ham videolar.
