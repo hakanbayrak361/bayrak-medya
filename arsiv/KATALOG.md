@@ -19,24 +19,24 @@ Bayrak Arşiv klasöründen seçilip küçültülmüş (en uzun kenar 1600px) fo
 | dosya | yön | içerik |
 |---|---|---|
 | grup_00.jpg | yatay | ihramlı yolcular oturuyor |
-| grup_01.jpg | yatay | havalimanında grup, yola çıkış |
-| grup_02.jpg | yatay | Mescid-i Nebevi şemsiyeleri altında grup |
-| grup_03.jpg | yatay | Medine'de ziyaret noktasında grup, Bayrak bayrağı |
-| grup_04.jpg | yatay | mescit içinde oturan grup |
+| grup_01.jpg | yatay | havalimanında grup, yola çıkış (2026-12-17 kullanıldı) |
+| grup_02.jpg | yatay | Mescid-i Nebevi şemsiyeleri altında grup (2026-12-19 Reels) |
+| grup_03.jpg | yatay | Medine'de ziyaret noktasında grup, Bayrak bayrağı (2026-12-19 Reels) |
+| grup_04.jpg | yatay | mescit içinde oturan grup (2026-12-14 kullanıldı) |
 | grup_05.jpg | yatay | Mescid-i Nebevi ve yeşil kubbe önünde grup (sabah) (2026-12-09 Reels) |
-| grup_06.jpg | yatay | kum tepesi önünde grup |
+| grup_06.jpg | yatay | kum tepesi önünde grup (2026-12-19 Reels) |
 | grup_07.jpg | yatay | kafes/parmaklık önünde grup |
-| grup_08.jpg | yatay | avizeli mescit içinde erkek grubu |
-| grup_09.jpg | yatay | gölgelik altında kadın grubu, Bayrak bayrağı |
+| grup_08.jpg | yatay | avizeli mescit içinde erkek grubu (2026-12-18 kullanıldı) |
+| grup_09.jpg | yatay | gölgelik altında kadın grubu, Bayrak bayrağı (2026-12-19 Reels) |
 | grup_10.jpg | yatay | kum tepesi önünde ihramlı ve karma grup |
 | grup_11.jpg | dikey | otelde yemek masası, kadın yolcular (2026-11-25 kullanıldı) |
 | grup_12.jpg | dikey | Uhud, Okçular Tepesi karşısında, BAYRAK "Umre Hatırası" pankartı (2026-11-25 kullanıldı) |
 | grup_13.jpg | yatay | taş duvarlı tarihi yapı içinde oturan grup |
 | grup_14.jpg | yatay | Kâbe önünde grup, gündüz (2026-11-25 kullanıldı) |
 | grup_15.jpg | yatay | Mescid-i Nebevi önünde grup, akşam ışıkları (2026-11-25 kullanıldı) |
-| grup_16.jpg | yatay | bahçede BAYRAK pankartıyla grup |
+| grup_16.jpg | yatay | bahçede BAYRAK pankartıyla grup (2026-12-19 Reels) |
 | grup_17.jpg | yatay | BAYRAK etiketli otobüs önünde yolcular (2026-12-05 kullanıldı) |
-| grup_18.jpg | yatay | havalimanı terminalinde büyük grup |
+| grup_18.jpg | yatay | havalimanı terminalinde büyük grup (2026-12-19 Reels) |
 | grup_19.jpg | dikey | Mescid-i Nebevi içinde oturan yaşlı yolcu |
 | grup_20.jpg | dikey | otel girişinde ihramlı erkekler (2026-11-25 kullanıldı) |
 | grup_21.jpg | yatay | Kâbe önünde grup, gece (2026-11-25 kullanıldı) |
@@ -94,3 +94,21 @@ Bilgisayardaki arşivde kalan: Videolar/ altında kullanılmamış diğer ham vi
 | dosya | içerik |
 |---|---|
 | (depoda yalnız tasarım: 2026-12/11-sevval-cuma/sv1.png) | Ofiste Şevval umresi pasaport teslimi, Erdoğan Yavuz (adı "Bey"siz yazılır), 11 Aralık 2026 Cuma gönderisinde kullanıldı |
+
+
+## dijital_asistan/ (Dijital Umre Asistanı ekran görüntüsünden kırpmalar; kullanıcı 13 Aralık 2026'da paylaştı)
+Yolculara yolculuktan önce WhatsApp gruplarında QR kodlu web sayfası olarak paylaşılan "Dijital Umre Asistanı / Çevrimdışı Yolcu Rehberi". Kırpmalar Kasım grubunun asistanından. Otel adı, uçuş numarası ve görevli telefonları gizlendi; ham ekran görüntüsü depoya konmadı.
+| dosya | içerik |
+|---|---|
+| program.png | gün gün tur ve transfer programı tablosu (Kasım grubu tarihleri) (2026-12-15 Reels) |
+| dua.png | telbiye duası kartı: Arapça, okunuş, anlam (2026-12-15 Reels) |
+| kart_gizli.png | taksiciye gösterilecek Arapça adres kartları, otel adları gizli (2026-12-15 Reels) |
+| acil_gizli.png | görevli ve Suudi acil numaraları, görevli telefonları gizli (2026-12-15 Reels) |
+
+## 14-19 Aralık 2026 haftası (onaylandı 13 Aralık)
+- 14 Ara Pzt 12:00 carousel "Kâbe'yi ilk gördüğünüz an" (2026-12/14-kabe-edep)
+- 15 Ara Sal 12:00 Reels "Dijital umre asistanı" (2026-12/15-dijital-asistan-reel)
+- 17 Ara Per 18:00 carousel "23 Aralık - 5 Ocak: 14 günde neler var?" (2026-12/17-aralik-program)
+- 18 Ara Cum 12:00 tekli "Hayırlı cumalar" (2026-12/18-hayirli-cumalar)
+- 19 Ara Cmt 19:00 Reels "Kasım grubumuzdan 6 kare" (2026-12/19-kasim-grubu-reel)
+Not: ofis tanıtımı artık yapılmıyor (kullanıcı talimatı, 13 Aralık 2026).
