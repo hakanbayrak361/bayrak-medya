@@ -131,6 +131,13 @@ Not: ofis tanıtımı artık yapılmıyor (kullanıcı talimatı, 13 Aralık 202
 | otobus_penceresi_yol.mp4 | dikey | Otobüs penceresinden çöl/dağ yolu |
 
 ## 21-27 Aralık 2026 haftası (onaylandı 21 Aralık; metinler 2026-12/metinler_21-27_aralik.txt)
+**İÇERİK SORUMLUSU'NA NOT (kullanıcı talimatı, 21 Aralık 2026):** Aşağıdaki 10 gönderi ERTELENDİ, hiçbiri 21-27 Aralık'ta çıkmaz. Hepsi aynı gün/saatle bir hafta sonra, 28 Aralık 2026 - 3 Ocak 2027 haftasında yayınlanır (ayrıntı metinler_21-27_aralik.txt başında). Yani 28 Aralık - 3 Ocak haftası zaten dolu: 27 Aralık Pazar çalışmasında o hafta için yeni gönderi hazırlama; yalnız Ocak tarihli içerik güncellemesi gerekiyorsa (fiyat, tarih) onu kontrol et ve sonraki haftaya (4-10 Ocak) geç.
+Bu hafta yerine çıkanlar (Yayın Sorumlusu, onaylandı 21 Aralık, metinler 2026-12/metinler_22-26_aralik_yayin.txt):
+- 22 Ara Sal 12:00 carousel Ocak yürüme mesafeli, 19 Ocak - 1 Şubat (2026-12/22-ocak-yurume-karusel; grup_00)
+- 24 Ara Per 18:00 carousel Tam Ramazan servisli (2026-12/24-tam-ramazan-karusel; grup_21)
+- 26 Ara Cmt 19:00 carousel Şevval yürüme mesafeli (2026-12/26-sevval-karusel; grup_19)
+Not: Ocak yürüme mesafeli turun tarihi 19 Ocak - 1 Şubat 2027 (kullanıcı onayı, 21 Aralık); sitede hâlâ 16-29 Ocak yazıyor, site güncellenecek.
+
 - 21 Ara Pzt 12:00 Reels Ocak yürüme mesafeli (2026-12/21-ocak-yurume-reel)
 - 21 Ara Pzt 19:00 carousel Ocak yürüme mesafeli (2026-12/21-ocak-yurume)
 - 22 Ara Sal 12:00 Reels Tam Ramazan servisli (2026-12/22-tam-ramazan-reel)

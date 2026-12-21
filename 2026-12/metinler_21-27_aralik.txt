@@ -1,3 +1,7 @@
+>>> ERTELENDİ (kullanıcı talimatı, 21 Aralık 2026): Bu dosyadaki 10 gönderinin hiçbiri 21-27 Aralık'ta yayınlanmaz; hepsi aynı gün ve saatlerle bir hafta sonraya, 28 Aralık 2026 - 3 Ocak 2027 haftasına kaydırıldı:
+>>> 1) 28 Ara Pzt 12:00 Reels · 2) 28 Ara Pzt 19:00 Carousel · 3) 29 Ara Sal 12:00 Reels · 4) 30 Ara Çar 12:00 Tekli · 5) 30 Ara Çar 19:00 Reels · 6) 31 Ara Per 12:00 Reels · 7) 31 Ara Per 18:00 Carousel · 8) 1 Oca Cum 12:00 Tekli (Cuma) · 9) 2 Oca Cmt 19:00 Reels · 10) 3 Oca Paz 19:00 Tekli
+>>> Metinler aynen geçerli. Bu hafta (22-26 Aralık) yerine Yayın Sorumlusu'nun 3 karuseli çıkıyor: metinler_22-26_aralik_yayin.txt.
+
 BAYRAK TURİZM · 21-27 ARALIK 2026 GÖNDERİLERİ (Facebook + Instagram @bayrak.tur, aynı metin) · onaylandı 21 Aralık
 Reels müziği: "Al Burdah (Maula Ya Salli)" - Mesut Kurtis. Uçuş/havayolu bilgisi yok (kullanıcı talimatı). 23 Aralık turu yok (kayıt kapandı).
 
