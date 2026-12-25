@@ -1,3 +1,4 @@
+>>> TARİH DÜZELTMESİ (25 Aralık 2026, kullanıcı): Ocak turu 23 Ocak - 5 Şubat 2027. Metin, p1_1, p1_5, p4_2 ve reel_ocak_yurume bu tarihe göre yenilendi.
 >>> ERTELENDİ (kullanıcı talimatı, 21 Aralık 2026): Bu dosyadaki 10 gönderinin hiçbiri 21-27 Aralık'ta yayınlanmaz; hepsi aynı gün ve saatlerle bir hafta sonraya, 28 Aralık 2026 - 3 Ocak 2027 haftasına kaydırıldı:
 >>> 1) 28 Ara Pzt 12:00 Reels · 2) 28 Ara Pzt 19:00 Carousel · 3) 29 Ara Sal 12:00 Reels · 4) 30 Ara Çar 12:00 Tekli · 5) 30 Ara Çar 19:00 Reels · 6) 31 Ara Per 12:00 Reels · 7) 31 Ara Per 18:00 Carousel · 8) 1 Oca Cum 12:00 Tekli (Cuma) · 9) 2 Oca Cmt 19:00 Reels · 10) 3 Oca Paz 19:00 Tekli
 >>> Metinler aynen geçerli. Bu hafta (22-26 Aralık) yerine Yayın Sorumlusu'nun 3 karuseli çıkıyor: metinler_22-26_aralik_yayin.txt.
@@ -8,7 +9,7 @@ Reels müziği: "Al Burdah (Maula Ya Salli)" - Mesut Kurtis. Uçuş/havayolu bil
 === 1) Pzt 21 Ara 12:00 · REELS (21-ocak-yurume-reel/reel_ocak_yurume.mp4) ===
 Sömestr tatilinde Harem'e yürüyerek gidin.
 
-19 Ocak - 1 Şubat 2027, 14 gün, yürüme mesafeli umre. Mekke'de 11 gün kalacağınız otel Harem'e yaklaşık 500 metre uzaklıkta. Medine'de 4 gün Merkeziye bölgesinde konaklama var. Rehber hoca eşliğinde 4 umre yapılıyor.
+23 Ocak - 5 Şubat 2027, 14 gün, yürüme mesafeli umre. Mekke'de 11 gün kalacağınız otel Harem'e yaklaşık 500 metre uzaklıkta. Medine'de 4 gün Merkeziye bölgesinde konaklama var. Rehber hoca eşliğinde 4 umre yapılıyor.
 
 Kişi başı 4 kişilik odada 1.750 $, 3 kişilikte 1.850 $, 2 kişilikte 2.000 $.
 
@@ -18,11 +19,11 @@ WhatsApp 0262 321 54 54
 #umre #sömestrumre #yürümemesafeliumre #kocaeliumre #izmitumre
 
 === 2) Pzt 21 Ara 19:00 · Carousel (21-ocak-yurume, p1_1..p1_6 sırayla) ===
-Harem'e yürüyerek sömestr umresi: 19 Ocak - 1 Şubat 2027, 14 gün.
+Harem'e yürüyerek sömestr umresi: 23 Ocak - 5 Şubat 2027, 14 gün.
 
 Kişi başı 4 kişilik odada 1.750 $, 3 kişilikte 1.850 $, 2 kişilikte 2.000 $. Çocuk (2-11 yaş) 1.000 $, bebek 500 $.
 
-Mekke'de 11 gün, Harem'e yaklaşık 500 metre mesafede otel. Namaza yürüyerek gidersiniz. Medine'de 4 gün Merkeziye bölgesinde kalınır. Programda 4 umre (gidiş, Ci'rane, Ten'im, Hudeybiye) ile Mekke ve Medine çevre ziyaretleri var. Pasaport çipli olmalı ve en az 1 Ağustos 2027'ye kadar geçerli olmalı.
+Mekke'de 11 gün, Harem'e yaklaşık 500 metre mesafede otel. Namaza yürüyerek gidersiniz. Medine'de 4 gün Merkeziye bölgesinde kalınır. Programda 4 umre (gidiş, Ci'rane, Ten'im, Hudeybiye) ile Mekke ve Medine çevre ziyaretleri var. Pasaport çipli olmalı ve en az 5 Ağustos 2027'ye kadar geçerli olmalı.
 
 Ön kayıt ücretsiz, ödeme alınmıyor: bayrakturizm.com.tr/turlar/ocak-somestr-yurume-mesafeli-umre
 WhatsApp 0262 321 54 54
@@ -78,8 +79,8 @@ WhatsApp 0262 321 54 54
 === 7) Per 24 Ara 18:00 · Carousel (24-umre-takvimi, p4_1..p4_4 sırayla) ===
 2027 umre takvimimiz. Kaydedin, size uyan tarihi WhatsApp'tan yazın.
 
-19 Ocak, yürüme mesafeli, 14 gün: 1.750 $'dan
-19 Ocak, servisli, 14 gün: 1.500 $'dan
+23 Ocak, yürüme mesafeli, 14 gün: 1.750 $'dan
+23 Ocak, servisli, 14 gün: 1.500 $'dan
 27 Ocak, servisli, 10 gün: 1.300 $'dan
 4 Şubat - 12 Mart, Tam Ramazan, servisli: 1.875 $'dan
 4-18 Şubat, Ramazan, servisli, 15 gün: 1.450 $'dan
